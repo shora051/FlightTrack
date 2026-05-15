@@ -7,6 +7,7 @@ from datetime import date
 AIRPORTS = [
     # Major US Airports
     ('ATL', 'ATL - Hartsfield-Jackson Atlanta International Airport'),
+    ('AUS', 'AUS - Austin-Bergstrom International Airport'),
     ('LAX', 'LAX - Los Angeles International Airport'),
     ('ORD', 'ORD - Chicago O\'Hare International Airport'),
     ('DFW', 'DFW - Dallas/Fort Worth International Airport'),
@@ -17,6 +18,7 @@ AIRPORTS = [
     ('LAS', 'LAS - McCarran International Airport'),
     ('MIA', 'MIA - Miami International Airport'),
     ('CLT', 'CLT - Charlotte Douglas International Airport'),
+    ('RDU', 'RDU - Raleigh-Durham International Airport'),
     ('PHX', 'PHX - Phoenix Sky Harbor International Airport'),
     ('IAH', 'IAH - George Bush Intercontinental Airport'),
     ('MCO', 'MCO - Orlando International Airport'),
