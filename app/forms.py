@@ -14,6 +14,7 @@ AIRPORTS = [
     ('DEN', 'DEN - Denver International Airport'),
     ('JFK', 'JFK - John F. Kennedy International Airport'),
     ('SFO', 'SFO - San Francisco International Airport'),
+    ('SJC', 'SJC - San Jose International Airport'),
     ('SEA', 'SEA - Seattle-Tacoma International Airport'),
     ('LAS', 'LAS - McCarran International Airport'),
     ('MIA', 'MIA - Miami International Airport'),
