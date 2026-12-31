@@ -61,7 +61,7 @@ AIRPORTS = [
     ('MAD', 'MAD - Madrid-Barajas Airport'),
     ('FCO', 'FCO - Rome Fiumicino Airport'),
     ('BCN', 'BCN - Barcelona-El Prat Airport'),
-    ('ZUR', 'ZUR - Zurich Airport'),
+    ('ZRH', 'ZRH - Zurich Airport'),
     ('VIE', 'VIE - Vienna International Airport'),
     ('BUD', 'BUD - Budapest Ferenc Liszt International Airport'),
     ('DOH', 'DOH - Hamad International Airport'),
