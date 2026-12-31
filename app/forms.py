@@ -63,6 +63,7 @@ AIRPORTS = [
     ('BCN', 'BCN - Barcelona-El Prat Airport'),
     ('ZUR', 'ZUR - Zurich Airport'),
     ('VIE', 'VIE - Vienna International Airport'),
+    ('BUD', 'BUD - Budapest Ferenc Liszt International Airport'),
     ('DOH', 'DOH - Hamad International Airport'),
     ('AUH', 'AUH - Abu Dhabi International Airport'),
     ('IST', 'IST - Istanbul Airport'),
